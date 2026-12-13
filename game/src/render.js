@@ -64,7 +64,7 @@ export function renderMap(run, ui) {
         + (isOpen ? ' data-action="enter-node" data-id="' + node.id + '"' : ' disabled')
         + ' title="' + NODE_LABELS[node.type] + '">'
         + '<span class="node-icon">' + mapIcon(node.type) + '</span>'
-        + '<span class="node-label">' + NODE_LABELS[node.type] + (isCurrent ? ' · YOU' : node.visited ? ' · done' : '') + '</span>'
+        + '<span class="node-label">' + NODE_LABELS[node.type] + (isCurrent ? ' · YOU' : '') + '</span>'
         + '</button>';
     }
   }

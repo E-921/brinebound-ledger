@@ -123,19 +123,19 @@ button:disabled { cursor: default; }
 .map-edge.open { stroke: var(--brine); stroke-width: 0.65; }
 .map-node {
   position: absolute; transform: translate(-50%, -50%);
-  width: 72px; padding: 2px 2px 2px;
+  width: 86px; padding: 3px 4px;
   background: #173d4d; border: 2.5px solid #2a6478; border-radius: 14px;
-  color: var(--cream); display: flex; flex-direction: column; align-items: center; gap: 1px;
+  color: var(--cream); display: flex; flex-direction: row; justify-content: center; align-items: center; gap: 5px; white-space: nowrap;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.45);
 }
-.node-icon svg { width: 22px; height: 22px; display: block; }
+.node-icon svg { width: 18px; height: 18px; display: block; }
 .node-label { font-size: 12px; font-weight: 700; letter-spacing: 0.03em; line-height: 1.1; }
 .map-node.visited { opacity: 0.55; border-color: var(--brass); }
 .map-node.current { opacity: 1; border-color: var(--brass); background: #4d3a12; }
 .map-node.open { border-color: var(--brine); background: #14453a; animation: nodePulse 1.6s ease-in-out infinite; }
 .map-node.open:hover { background: #1a5a4a; transform: translate(-50%, -54%); }
 .map-node.node-boss { width: 92px; border-color: var(--red); background: #47151d; }
-.map-node.node-boss .node-icon svg { width: 32px; height: 32px; }
+.map-node.node-boss .node-icon svg { width: 24px; height: 24px; }
 .map-node.node-elite { border-color: #b5179e; }
 @keyframes nodePulse {
   0%, 100% { box-shadow: 0 4px 10px rgba(0, 0, 0, 0.45); }
